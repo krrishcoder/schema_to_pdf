@@ -1,0 +1,22 @@
+# Ignore virtual environment folders
+venv/
+.venv/
+env/
+ENV/
+
+# Common Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# OS and IDE junk
+.DS_Store
+.idea/
+.vscode/
+
+# Output or model directories
+outputs/
+logs/
